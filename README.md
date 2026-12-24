@@ -50,5 +50,6 @@ One architecture, one dataset family and three seeds. The results do not establi
 
 ## Authors
 
-Dhruv Gupta, Anand Singh and Mr. Niteesh Kumar Mishra  
+Dhruv Gupta, Anand Singh  
+Guide: Mr. Niteesh Kumar Mishra  
 Department of Computer Science and Engineering, Galgotias University
