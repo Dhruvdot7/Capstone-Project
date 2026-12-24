@@ -1,0 +1,469 @@
+condition,selector,target_coverage,coverage,selective_risk,selective_accuracy
+clean,MSP,0.1,0.1,0.0,1.0
+clean,MSP,0.25,0.25,0.0016,0.9984
+clean,MSP,0.5,0.5,0.0054,0.9946
+clean,MSP,0.75,0.75,0.030933333333333334,0.9690666666666666
+clean,MSP,0.9,0.9,0.0748888888888889,0.9251111111111111
+clean,MSP,1.0,1.0,0.1197,0.8803
+clean,Temperature MSP,0.1,0.1,0.0,1.0
+clean,Temperature MSP,0.25,0.25,0.002,0.998
+clean,Temperature MSP,0.5,0.5,0.0056,0.9944
+clean,Temperature MSP,0.75,0.75,0.0312,0.9688
+clean,Temperature MSP,0.9,0.9,0.07366666666666667,0.9263333333333333
+clean,Temperature MSP,1.0,1.0,0.1197,0.8803
+clean,Global,0.1,0.1,0.187,0.813
+clean,Global,0.25,0.25,0.1728,0.8271999999999999
+clean,Global,0.5,0.5,0.148,0.852
+clean,Global,0.75,0.75,0.136,0.864
+clean,Global,0.9,0.9,0.12622222222222224,0.8737777777777778
+clean,Global,1.0,1.0,0.1197,0.8803
+clean,Nearest class,0.1,0.1,0.16,0.84
+clean,Nearest class,0.25,0.25,0.1604,0.8396
+clean,Nearest class,0.5,0.5,0.1442,0.8558
+clean,Nearest class,0.75,0.75,0.134,0.866
+clean,Nearest class,0.9,0.9,0.12555555555555556,0.8744444444444445
+clean,Nearest class,1.0,1.0,0.1197,0.8803
+clean,Predicted class,0.1,0.1,0.151,0.849
+clean,Predicted class,0.25,0.25,0.15,0.85
+clean,Predicted class,0.5,0.5,0.1388,0.8612
+clean,Predicted class,0.75,0.75,0.13133333333333333,0.8686666666666667
+clean,Predicted class,0.9,0.9,0.12444444444444444,0.8755555555555555
+clean,Predicted class,1.0,1.0,0.1197,0.8803
+clean,Equal fusion,0.1,0.1,0.001,0.999
+clean,Equal fusion,0.25,0.25,0.01,0.99
+clean,Equal fusion,0.5,0.5,0.0476,0.9524
+clean,Equal fusion,0.75,0.75,0.08306666666666666,0.9169333333333334
+clean,Equal fusion,0.9,0.9,0.09877777777777778,0.9012222222222223
+clean,Equal fusion,1.0,1.0,0.1197,0.8803
+gaussian_noise_severity_1,MSP,0.1,0.1,0.004,0.996
+gaussian_noise_severity_1,MSP,0.25,0.25,0.0404,0.9596
+gaussian_noise_severity_1,MSP,0.5,0.5,0.1338,0.8662
+gaussian_noise_severity_1,MSP,0.75,0.75,0.2416,0.7584
+gaussian_noise_severity_1,MSP,0.9,0.9,0.306,0.694
+gaussian_noise_severity_1,MSP,1.0,1.0,0.3463,0.6537
+gaussian_noise_severity_1,Temperature MSP,0.1,0.1,0.003,0.997
+gaussian_noise_severity_1,Temperature MSP,0.25,0.25,0.0392,0.9608
+gaussian_noise_severity_1,Temperature MSP,0.5,0.5,0.1314,0.8686
+gaussian_noise_severity_1,Temperature MSP,0.75,0.75,0.24146666666666666,0.7585333333333333
+gaussian_noise_severity_1,Temperature MSP,0.9,0.9,0.3035555555555556,0.6964444444444444
+gaussian_noise_severity_1,Temperature MSP,1.0,1.0,0.3463,0.6537
+gaussian_noise_severity_1,Global,0.1,0.1,0.455,0.5449999999999999
+gaussian_noise_severity_1,Global,0.25,0.25,0.4592,0.5408
+gaussian_noise_severity_1,Global,0.5,0.5,0.4196,0.5804
+gaussian_noise_severity_1,Global,0.75,0.75,0.38893333333333335,0.6110666666666666
+gaussian_noise_severity_1,Global,0.9,0.9,0.366,0.634
+gaussian_noise_severity_1,Global,1.0,1.0,0.3463,0.6537
+gaussian_noise_severity_1,Nearest class,0.1,0.1,0.423,0.577
+gaussian_noise_severity_1,Nearest class,0.25,0.25,0.4352,0.5648
+gaussian_noise_severity_1,Nearest class,0.5,0.5,0.4108,0.5892
+gaussian_noise_severity_1,Nearest class,0.75,0.75,0.3836,0.6164000000000001
+gaussian_noise_severity_1,Nearest class,0.9,0.9,0.3638888888888889,0.6361111111111111
+gaussian_noise_severity_1,Nearest class,1.0,1.0,0.3463,0.6537
+gaussian_noise_severity_1,Predicted class,0.1,0.1,0.413,0.587
+gaussian_noise_severity_1,Predicted class,0.25,0.25,0.4208,0.5791999999999999
+gaussian_noise_severity_1,Predicted class,0.5,0.5,0.403,0.597
+gaussian_noise_severity_1,Predicted class,0.75,0.75,0.3814666666666667,0.6185333333333334
+gaussian_noise_severity_1,Predicted class,0.9,0.9,0.36177777777777775,0.6382222222222222
+gaussian_noise_severity_1,Predicted class,1.0,1.0,0.3463,0.6537
+gaussian_noise_severity_1,Equal fusion,0.1,0.1,0.054,0.946
+gaussian_noise_severity_1,Equal fusion,0.25,0.25,0.1296,0.8704000000000001
+gaussian_noise_severity_1,Equal fusion,0.5,0.5,0.2394,0.7605999999999999
+gaussian_noise_severity_1,Equal fusion,0.75,0.75,0.3178666666666667,0.6821333333333333
+gaussian_noise_severity_1,Equal fusion,0.9,0.9,0.3402222222222222,0.6597777777777778
+gaussian_noise_severity_1,Equal fusion,1.0,1.0,0.3463,0.6537
+gaussian_noise_severity_2,MSP,0.1,0.1,0.35,0.65
+gaussian_noise_severity_2,MSP,0.25,0.25,0.5176,0.48240000000000005
+gaussian_noise_severity_2,MSP,0.5,0.5,0.6254,0.37460000000000004
+gaussian_noise_severity_2,MSP,0.75,0.75,0.6701333333333334,0.32986666666666664
+gaussian_noise_severity_2,MSP,0.9,0.9,0.6856666666666666,0.31433333333333335
+gaussian_noise_severity_2,MSP,1.0,1.0,0.6977,0.3023
+gaussian_noise_severity_2,Temperature MSP,0.1,0.1,0.339,0.661
+gaussian_noise_severity_2,Temperature MSP,0.25,0.25,0.5168,0.48319999999999996
+gaussian_noise_severity_2,Temperature MSP,0.5,0.5,0.621,0.379
+gaussian_noise_severity_2,Temperature MSP,0.75,0.75,0.6696,0.3304
+gaussian_noise_severity_2,Temperature MSP,0.9,0.9,0.6854444444444444,0.3145555555555556
+gaussian_noise_severity_2,Temperature MSP,1.0,1.0,0.6977,0.3023
+gaussian_noise_severity_2,Global,0.1,0.1,0.68,0.31999999999999995
+gaussian_noise_severity_2,Global,0.25,0.25,0.7112,0.28879999999999995
+gaussian_noise_severity_2,Global,0.5,0.5,0.7252,0.27480000000000004
+gaussian_noise_severity_2,Global,0.75,0.75,0.7230666666666666,0.27693333333333336
+gaussian_noise_severity_2,Global,0.9,0.9,0.7116666666666667,0.28833333333333333
+gaussian_noise_severity_2,Global,1.0,1.0,0.6977,0.3023
+gaussian_noise_severity_2,Nearest class,0.1,0.1,0.678,0.32199999999999995
+gaussian_noise_severity_2,Nearest class,0.25,0.25,0.71,0.29000000000000004
+gaussian_noise_severity_2,Nearest class,0.5,0.5,0.7262,0.27380000000000004
+gaussian_noise_severity_2,Nearest class,0.75,0.75,0.724,0.276
+gaussian_noise_severity_2,Nearest class,0.9,0.9,0.7121111111111111,0.28788888888888886
+gaussian_noise_severity_2,Nearest class,1.0,1.0,0.6977,0.3023
+gaussian_noise_severity_2,Predicted class,0.1,0.1,0.699,0.30100000000000005
+gaussian_noise_severity_2,Predicted class,0.25,0.25,0.722,0.278
+gaussian_noise_severity_2,Predicted class,0.5,0.5,0.7312,0.26880000000000004
+gaussian_noise_severity_2,Predicted class,0.75,0.75,0.7261333333333333,0.2738666666666667
+gaussian_noise_severity_2,Predicted class,0.9,0.9,0.7113333333333334,0.2886666666666666
+gaussian_noise_severity_2,Predicted class,1.0,1.0,0.6977,0.3023
+gaussian_noise_severity_2,Equal fusion,0.1,0.1,0.472,0.528
+gaussian_noise_severity_2,Equal fusion,0.25,0.25,0.6,0.4
+gaussian_noise_severity_2,Equal fusion,0.5,0.5,0.679,0.32099999999999995
+gaussian_noise_severity_2,Equal fusion,0.75,0.75,0.6965333333333333,0.30346666666666666
+gaussian_noise_severity_2,Equal fusion,0.9,0.9,0.7002222222222222,0.2997777777777778
+gaussian_noise_severity_2,Equal fusion,1.0,1.0,0.6977,0.3023
+gaussian_noise_severity_3,MSP,0.1,0.1,0.761,0.239
+gaussian_noise_severity_3,MSP,0.25,0.25,0.8108,0.18920000000000003
+gaussian_noise_severity_3,MSP,0.5,0.5,0.839,0.16100000000000003
+gaussian_noise_severity_3,MSP,0.75,0.75,0.8556,0.14439999999999997
+gaussian_noise_severity_3,MSP,0.9,0.9,0.8634444444444445,0.13655555555555554
+gaussian_noise_severity_3,MSP,1.0,1.0,0.8674,0.13260000000000005
+gaussian_noise_severity_3,Temperature MSP,0.1,0.1,0.745,0.255
+gaussian_noise_severity_3,Temperature MSP,0.25,0.25,0.8064,0.1936
+gaussian_noise_severity_3,Temperature MSP,0.5,0.5,0.8354,0.16459999999999997
+gaussian_noise_severity_3,Temperature MSP,0.75,0.75,0.8522666666666666,0.14773333333333338
+gaussian_noise_severity_3,Temperature MSP,0.9,0.9,0.8622222222222222,0.13777777777777778
+gaussian_noise_severity_3,Temperature MSP,1.0,1.0,0.8674,0.13260000000000005
+gaussian_noise_severity_3,Global,0.1,0.1,0.826,0.17400000000000004
+gaussian_noise_severity_3,Global,0.25,0.25,0.8396,0.1604
+gaussian_noise_severity_3,Global,0.5,0.5,0.856,0.14400000000000002
+gaussian_noise_severity_3,Global,0.75,0.75,0.8624,0.13759999999999994
+gaussian_noise_severity_3,Global,0.9,0.9,0.869,0.131
+gaussian_noise_severity_3,Global,1.0,1.0,0.8674,0.13260000000000005
+gaussian_noise_severity_3,Nearest class,0.1,0.1,0.819,0.18100000000000005
+gaussian_noise_severity_3,Nearest class,0.25,0.25,0.8384,0.16159999999999997
+gaussian_noise_severity_3,Nearest class,0.5,0.5,0.8548,0.1452
+gaussian_noise_severity_3,Nearest class,0.75,0.75,0.8624,0.13759999999999994
+gaussian_noise_severity_3,Nearest class,0.9,0.9,0.869,0.131
+gaussian_noise_severity_3,Nearest class,1.0,1.0,0.8674,0.13260000000000005
+gaussian_noise_severity_3,Predicted class,0.1,0.1,0.817,0.18300000000000005
+gaussian_noise_severity_3,Predicted class,0.25,0.25,0.8376,0.1624
+gaussian_noise_severity_3,Predicted class,0.5,0.5,0.8554,0.14459999999999995
+gaussian_noise_severity_3,Predicted class,0.75,0.75,0.8626666666666667,0.1373333333333333
+gaussian_noise_severity_3,Predicted class,0.9,0.9,0.8688888888888889,0.13111111111111107
+gaussian_noise_severity_3,Predicted class,1.0,1.0,0.8674,0.13260000000000005
+gaussian_noise_severity_3,Equal fusion,0.1,0.1,0.792,0.20799999999999996
+gaussian_noise_severity_3,Equal fusion,0.25,0.25,0.8132,0.18679999999999997
+gaussian_noise_severity_3,Equal fusion,0.5,0.5,0.8468,0.1532
+gaussian_noise_severity_3,Equal fusion,0.75,0.75,0.8556,0.14439999999999997
+gaussian_noise_severity_3,Equal fusion,0.9,0.9,0.8627777777777778,0.13722222222222225
+gaussian_noise_severity_3,Equal fusion,1.0,1.0,0.8674,0.13260000000000005
+brightness_severity_1,MSP,0.1,0.1,0.0,1.0
+brightness_severity_1,MSP,0.25,0.25,0.0012,0.9988
+brightness_severity_1,MSP,0.5,0.5,0.0052,0.9948
+brightness_severity_1,MSP,0.75,0.75,0.0316,0.9684
+brightness_severity_1,MSP,0.9,0.9,0.07333333333333333,0.9266666666666666
+brightness_severity_1,MSP,1.0,1.0,0.1197,0.8803
+brightness_severity_1,Temperature MSP,0.1,0.1,0.0,1.0
+brightness_severity_1,Temperature MSP,0.25,0.25,0.0016,0.9984
+brightness_severity_1,Temperature MSP,0.5,0.5,0.0054,0.9946
+brightness_severity_1,Temperature MSP,0.75,0.75,0.0304,0.9696
+brightness_severity_1,Temperature MSP,0.9,0.9,0.07377777777777778,0.9262222222222223
+brightness_severity_1,Temperature MSP,1.0,1.0,0.1197,0.8803
+brightness_severity_1,Global,0.1,0.1,0.198,0.802
+brightness_severity_1,Global,0.25,0.25,0.1716,0.8284
+brightness_severity_1,Global,0.5,0.5,0.151,0.849
+brightness_severity_1,Global,0.75,0.75,0.13626666666666667,0.8637333333333334
+brightness_severity_1,Global,0.9,0.9,0.126,0.874
+brightness_severity_1,Global,1.0,1.0,0.1197,0.8803
+brightness_severity_1,Nearest class,0.1,0.1,0.174,0.8260000000000001
+brightness_severity_1,Nearest class,0.25,0.25,0.1584,0.8416
+brightness_severity_1,Nearest class,0.5,0.5,0.1434,0.8566
+brightness_severity_1,Nearest class,0.75,0.75,0.13386666666666666,0.8661333333333333
+brightness_severity_1,Nearest class,0.9,0.9,0.12533333333333332,0.8746666666666667
+brightness_severity_1,Nearest class,1.0,1.0,0.1197,0.8803
+brightness_severity_1,Predicted class,0.1,0.1,0.164,0.836
+brightness_severity_1,Predicted class,0.25,0.25,0.1524,0.8476
+brightness_severity_1,Predicted class,0.5,0.5,0.1386,0.8613999999999999
+brightness_severity_1,Predicted class,0.75,0.75,0.13133333333333333,0.8686666666666667
+brightness_severity_1,Predicted class,0.9,0.9,0.12422222222222222,0.8757777777777778
+brightness_severity_1,Predicted class,1.0,1.0,0.1197,0.8803
+brightness_severity_1,Equal fusion,0.1,0.1,0.0,1.0
+brightness_severity_1,Equal fusion,0.25,0.25,0.0128,0.9872
+brightness_severity_1,Equal fusion,0.5,0.5,0.045,0.955
+brightness_severity_1,Equal fusion,0.75,0.75,0.08053333333333333,0.9194666666666667
+brightness_severity_1,Equal fusion,0.9,0.9,0.09955555555555555,0.9004444444444445
+brightness_severity_1,Equal fusion,1.0,1.0,0.1197,0.8803
+brightness_severity_2,MSP,0.1,0.1,0.0,1.0
+brightness_severity_2,MSP,0.25,0.25,0.0024,0.9976
+brightness_severity_2,MSP,0.5,0.5,0.0074,0.9926
+brightness_severity_2,MSP,0.75,0.75,0.04,0.96
+brightness_severity_2,MSP,0.9,0.9,0.08588888888888889,0.9141111111111111
+brightness_severity_2,MSP,1.0,1.0,0.1329,0.8671
+brightness_severity_2,Temperature MSP,0.1,0.1,0.0,1.0
+brightness_severity_2,Temperature MSP,0.25,0.25,0.0024,0.9976
+brightness_severity_2,Temperature MSP,0.5,0.5,0.0076,0.9924
+brightness_severity_2,Temperature MSP,0.75,0.75,0.039066666666666666,0.9609333333333333
+brightness_severity_2,Temperature MSP,0.9,0.9,0.08666666666666667,0.9133333333333333
+brightness_severity_2,Temperature MSP,1.0,1.0,0.1329,0.8671
+brightness_severity_2,Global,0.1,0.1,0.221,0.779
+brightness_severity_2,Global,0.25,0.25,0.1916,0.8084
+brightness_severity_2,Global,0.5,0.5,0.1706,0.8294
+brightness_severity_2,Global,0.75,0.75,0.15186666666666668,0.8481333333333333
+brightness_severity_2,Global,0.9,0.9,0.1401111111111111,0.8598888888888889
+brightness_severity_2,Global,1.0,1.0,0.1329,0.8671
+brightness_severity_2,Nearest class,0.1,0.1,0.198,0.802
+brightness_severity_2,Nearest class,0.25,0.25,0.1768,0.8231999999999999
+brightness_severity_2,Nearest class,0.5,0.5,0.1644,0.8356
+brightness_severity_2,Nearest class,0.75,0.75,0.14946666666666666,0.8505333333333334
+brightness_severity_2,Nearest class,0.9,0.9,0.13933333333333334,0.8606666666666667
+brightness_severity_2,Nearest class,1.0,1.0,0.1329,0.8671
+brightness_severity_2,Predicted class,0.1,0.1,0.182,0.8180000000000001
+brightness_severity_2,Predicted class,0.25,0.25,0.1656,0.8344
+brightness_severity_2,Predicted class,0.5,0.5,0.159,0.841
+brightness_severity_2,Predicted class,0.75,0.75,0.1456,0.8544
+brightness_severity_2,Predicted class,0.9,0.9,0.13866666666666666,0.8613333333333333
+brightness_severity_2,Predicted class,1.0,1.0,0.1329,0.8671
+brightness_severity_2,Equal fusion,0.1,0.1,0.001,0.999
+brightness_severity_2,Equal fusion,0.25,0.25,0.0136,0.9864
+brightness_severity_2,Equal fusion,0.5,0.5,0.049,0.951
+brightness_severity_2,Equal fusion,0.75,0.75,0.096,0.904
+brightness_severity_2,Equal fusion,0.9,0.9,0.11755555555555555,0.8824444444444445
+brightness_severity_2,Equal fusion,1.0,1.0,0.1329,0.8671
+brightness_severity_3,MSP,0.1,0.1,0.0,1.0
+brightness_severity_3,MSP,0.25,0.25,0.0048,0.9952
+brightness_severity_3,MSP,0.5,0.5,0.0196,0.9804
+brightness_severity_3,MSP,0.75,0.75,0.08666666666666667,0.9133333333333333
+brightness_severity_3,MSP,0.9,0.9,0.15188888888888888,0.8481111111111111
+brightness_severity_3,MSP,1.0,1.0,0.2008,0.7992
+brightness_severity_3,Temperature MSP,0.1,0.1,0.0,1.0
+brightness_severity_3,Temperature MSP,0.25,0.25,0.0052,0.9948
+brightness_severity_3,Temperature MSP,0.5,0.5,0.021,0.979
+brightness_severity_3,Temperature MSP,0.75,0.75,0.08586666666666666,0.9141333333333334
+brightness_severity_3,Temperature MSP,0.9,0.9,0.1497777777777778,0.8502222222222222
+brightness_severity_3,Temperature MSP,1.0,1.0,0.2008,0.7992
+brightness_severity_3,Global,0.1,0.1,0.306,0.694
+brightness_severity_3,Global,0.25,0.25,0.2908,0.7092
+brightness_severity_3,Global,0.5,0.5,0.2582,0.7418
+brightness_severity_3,Global,0.75,0.75,0.23013333333333333,0.7698666666666667
+brightness_severity_3,Global,0.9,0.9,0.21322222222222223,0.7867777777777778
+brightness_severity_3,Global,1.0,1.0,0.2008,0.7992
+brightness_severity_3,Nearest class,0.1,0.1,0.278,0.722
+brightness_severity_3,Nearest class,0.25,0.25,0.2668,0.7332000000000001
+brightness_severity_3,Nearest class,0.5,0.5,0.2504,0.7496
+brightness_severity_3,Nearest class,0.75,0.75,0.22626666666666667,0.7737333333333334
+brightness_severity_3,Nearest class,0.9,0.9,0.21222222222222223,0.7877777777777778
+brightness_severity_3,Nearest class,1.0,1.0,0.2008,0.7992
+brightness_severity_3,Predicted class,0.1,0.1,0.258,0.742
+brightness_severity_3,Predicted class,0.25,0.25,0.2556,0.7444
+brightness_severity_3,Predicted class,0.5,0.5,0.2456,0.7544
+brightness_severity_3,Predicted class,0.75,0.75,0.2236,0.7764
+brightness_severity_3,Predicted class,0.9,0.9,0.21133333333333335,0.7886666666666666
+brightness_severity_3,Predicted class,1.0,1.0,0.2008,0.7992
+brightness_severity_3,Equal fusion,0.1,0.1,0.006,0.994
+brightness_severity_3,Equal fusion,0.25,0.25,0.0184,0.9816
+brightness_severity_3,Equal fusion,0.5,0.5,0.0736,0.9264
+brightness_severity_3,Equal fusion,0.75,0.75,0.1636,0.8364
+brightness_severity_3,Equal fusion,0.9,0.9,0.18877777777777777,0.8112222222222223
+brightness_severity_3,Equal fusion,1.0,1.0,0.2008,0.7992
+contrast_severity_1,MSP,0.1,0.1,0.0,1.0
+contrast_severity_1,MSP,0.25,0.25,0.0008,0.9992
+contrast_severity_1,MSP,0.5,0.5,0.0058,0.9942
+contrast_severity_1,MSP,0.75,0.75,0.0304,0.9696
+contrast_severity_1,MSP,0.9,0.9,0.07666666666666666,0.9233333333333333
+contrast_severity_1,MSP,1.0,1.0,0.1193,0.8807
+contrast_severity_1,Temperature MSP,0.1,0.1,0.0,1.0
+contrast_severity_1,Temperature MSP,0.25,0.25,0.0008,0.9992
+contrast_severity_1,Temperature MSP,0.5,0.5,0.0052,0.9948
+contrast_severity_1,Temperature MSP,0.75,0.75,0.030133333333333335,0.9698666666666667
+contrast_severity_1,Temperature MSP,0.9,0.9,0.07611111111111112,0.9238888888888889
+contrast_severity_1,Temperature MSP,1.0,1.0,0.1193,0.8807
+contrast_severity_1,Global,0.1,0.1,0.187,0.813
+contrast_severity_1,Global,0.25,0.25,0.1696,0.8304
+contrast_severity_1,Global,0.5,0.5,0.1504,0.8496
+contrast_severity_1,Global,0.75,0.75,0.13693333333333332,0.8630666666666666
+contrast_severity_1,Global,0.9,0.9,0.12588888888888888,0.8741111111111111
+contrast_severity_1,Global,1.0,1.0,0.1193,0.8807
+contrast_severity_1,Nearest class,0.1,0.1,0.167,0.833
+contrast_severity_1,Nearest class,0.25,0.25,0.158,0.842
+contrast_severity_1,Nearest class,0.5,0.5,0.1436,0.8564
+contrast_severity_1,Nearest class,0.75,0.75,0.1348,0.8652
+contrast_severity_1,Nearest class,0.9,0.9,0.12555555555555556,0.8744444444444445
+contrast_severity_1,Nearest class,1.0,1.0,0.1193,0.8807
+contrast_severity_1,Predicted class,0.1,0.1,0.157,0.843
+contrast_severity_1,Predicted class,0.25,0.25,0.15,0.85
+contrast_severity_1,Predicted class,0.5,0.5,0.1376,0.8624
+contrast_severity_1,Predicted class,0.75,0.75,0.13306666666666667,0.8669333333333333
+contrast_severity_1,Predicted class,0.9,0.9,0.125,0.875
+contrast_severity_1,Predicted class,1.0,1.0,0.1193,0.8807
+contrast_severity_1,Equal fusion,0.1,0.1,0.001,0.999
+contrast_severity_1,Equal fusion,0.25,0.25,0.01,0.99
+contrast_severity_1,Equal fusion,0.5,0.5,0.0424,0.9576
+contrast_severity_1,Equal fusion,0.75,0.75,0.08426666666666667,0.9157333333333333
+contrast_severity_1,Equal fusion,0.9,0.9,0.10322222222222223,0.8967777777777778
+contrast_severity_1,Equal fusion,1.0,1.0,0.1193,0.8807
+contrast_severity_2,MSP,0.1,0.1,0.0,1.0
+contrast_severity_2,MSP,0.25,0.25,0.0012,0.9988
+contrast_severity_2,MSP,0.5,0.5,0.0106,0.9894
+contrast_severity_2,MSP,0.75,0.75,0.04786666666666667,0.9521333333333333
+contrast_severity_2,MSP,0.9,0.9,0.10233333333333333,0.8976666666666666
+contrast_severity_2,MSP,1.0,1.0,0.15,0.85
+contrast_severity_2,Temperature MSP,0.1,0.1,0.0,1.0
+contrast_severity_2,Temperature MSP,0.25,0.25,0.0012,0.9988
+contrast_severity_2,Temperature MSP,0.5,0.5,0.0106,0.9894
+contrast_severity_2,Temperature MSP,0.75,0.75,0.04613333333333333,0.9538666666666666
+contrast_severity_2,Temperature MSP,0.9,0.9,0.10222222222222223,0.8977777777777778
+contrast_severity_2,Temperature MSP,1.0,1.0,0.15,0.85
+contrast_severity_2,Global,0.1,0.1,0.214,0.786
+contrast_severity_2,Global,0.25,0.25,0.198,0.802
+contrast_severity_2,Global,0.5,0.5,0.1858,0.8142
+contrast_severity_2,Global,0.75,0.75,0.17013333333333333,0.8298666666666666
+contrast_severity_2,Global,0.9,0.9,0.15855555555555556,0.8414444444444444
+contrast_severity_2,Global,1.0,1.0,0.15,0.85
+contrast_severity_2,Nearest class,0.1,0.1,0.179,0.821
+contrast_severity_2,Nearest class,0.25,0.25,0.182,0.8180000000000001
+contrast_severity_2,Nearest class,0.5,0.5,0.178,0.8220000000000001
+contrast_severity_2,Nearest class,0.75,0.75,0.16733333333333333,0.8326666666666667
+contrast_severity_2,Nearest class,0.9,0.9,0.15744444444444444,0.8425555555555555
+contrast_severity_2,Nearest class,1.0,1.0,0.15,0.85
+contrast_severity_2,Predicted class,0.1,0.1,0.171,0.829
+contrast_severity_2,Predicted class,0.25,0.25,0.172,0.8280000000000001
+contrast_severity_2,Predicted class,0.5,0.5,0.1716,0.8284
+contrast_severity_2,Predicted class,0.75,0.75,0.16493333333333332,0.8350666666666666
+contrast_severity_2,Predicted class,0.9,0.9,0.15622222222222223,0.8437777777777777
+contrast_severity_2,Predicted class,1.0,1.0,0.15,0.85
+contrast_severity_2,Equal fusion,0.1,0.1,0.001,0.999
+contrast_severity_2,Equal fusion,0.25,0.25,0.0124,0.9876
+contrast_severity_2,Equal fusion,0.5,0.5,0.0442,0.9558
+contrast_severity_2,Equal fusion,0.75,0.75,0.1092,0.8908
+contrast_severity_2,Equal fusion,0.9,0.9,0.13422222222222221,0.8657777777777778
+contrast_severity_2,Equal fusion,1.0,1.0,0.15,0.85
+contrast_severity_3,MSP,0.1,0.1,0.003,0.997
+contrast_severity_3,MSP,0.25,0.25,0.0104,0.9896
+contrast_severity_3,MSP,0.5,0.5,0.0514,0.9486
+contrast_severity_3,MSP,0.75,0.75,0.13426666666666667,0.8657333333333334
+contrast_severity_3,MSP,0.9,0.9,0.2011111111111111,0.7988888888888889
+contrast_severity_3,MSP,1.0,1.0,0.2498,0.7502
+contrast_severity_3,Temperature MSP,0.1,0.1,0.003,0.997
+contrast_severity_3,Temperature MSP,0.25,0.25,0.0096,0.9904
+contrast_severity_3,Temperature MSP,0.5,0.5,0.0518,0.9482
+contrast_severity_3,Temperature MSP,0.75,0.75,0.1316,0.8684000000000001
+contrast_severity_3,Temperature MSP,0.9,0.9,0.19977777777777778,0.8002222222222222
+contrast_severity_3,Temperature MSP,1.0,1.0,0.2498,0.7502
+contrast_severity_3,Global,0.1,0.1,0.289,0.7110000000000001
+contrast_severity_3,Global,0.25,0.25,0.302,0.698
+contrast_severity_3,Global,0.5,0.5,0.2902,0.7098
+contrast_severity_3,Global,0.75,0.75,0.2696,0.7303999999999999
+contrast_severity_3,Global,0.9,0.9,0.2588888888888889,0.741111111111111
+contrast_severity_3,Global,1.0,1.0,0.2498,0.7502
+contrast_severity_3,Nearest class,0.1,0.1,0.248,0.752
+contrast_severity_3,Nearest class,0.25,0.25,0.2804,0.7196
+contrast_severity_3,Nearest class,0.5,0.5,0.2778,0.7222
+contrast_severity_3,Nearest class,0.75,0.75,0.2657333333333333,0.7342666666666666
+contrast_severity_3,Nearest class,0.9,0.9,0.25722222222222224,0.7427777777777778
+contrast_severity_3,Nearest class,1.0,1.0,0.2498,0.7502
+contrast_severity_3,Predicted class,0.1,0.1,0.233,0.767
+contrast_severity_3,Predicted class,0.25,0.25,0.2708,0.7292000000000001
+contrast_severity_3,Predicted class,0.5,0.5,0.2722,0.7278
+contrast_severity_3,Predicted class,0.75,0.75,0.264,0.736
+contrast_severity_3,Predicted class,0.9,0.9,0.2564444444444444,0.7435555555555555
+contrast_severity_3,Predicted class,1.0,1.0,0.2498,0.7502
+contrast_severity_3,Equal fusion,0.1,0.1,0.01,0.99
+contrast_severity_3,Equal fusion,0.25,0.25,0.044,0.956
+contrast_severity_3,Equal fusion,0.5,0.5,0.1128,0.8872
+contrast_severity_3,Equal fusion,0.75,0.75,0.20066666666666666,0.7993333333333333
+contrast_severity_3,Equal fusion,0.9,0.9,0.2298888888888889,0.7701111111111111
+contrast_severity_3,Equal fusion,1.0,1.0,0.2498,0.7502
+gaussian_blur_severity_1,MSP,0.1,0.1,0.0,1.0
+gaussian_blur_severity_1,MSP,0.25,0.25,0.0016,0.9984
+gaussian_blur_severity_1,MSP,0.5,0.5,0.0072,0.9928
+gaussian_blur_severity_1,MSP,0.75,0.75,0.040933333333333335,0.9590666666666666
+gaussian_blur_severity_1,MSP,0.9,0.9,0.09233333333333334,0.9076666666666666
+gaussian_blur_severity_1,MSP,1.0,1.0,0.1401,0.8599
+gaussian_blur_severity_1,Temperature MSP,0.1,0.1,0.0,1.0
+gaussian_blur_severity_1,Temperature MSP,0.25,0.25,0.0016,0.9984
+gaussian_blur_severity_1,Temperature MSP,0.5,0.5,0.007,0.993
+gaussian_blur_severity_1,Temperature MSP,0.75,0.75,0.04106666666666667,0.9589333333333333
+gaussian_blur_severity_1,Temperature MSP,0.9,0.9,0.092,0.908
+gaussian_blur_severity_1,Temperature MSP,1.0,1.0,0.1401,0.8599
+gaussian_blur_severity_1,Global,0.1,0.1,0.215,0.785
+gaussian_blur_severity_1,Global,0.25,0.25,0.1904,0.8096
+gaussian_blur_severity_1,Global,0.5,0.5,0.1736,0.8264
+gaussian_blur_severity_1,Global,0.75,0.75,0.15786666666666666,0.8421333333333334
+gaussian_blur_severity_1,Global,0.9,0.9,0.1481111111111111,0.8518888888888889
+gaussian_blur_severity_1,Global,1.0,1.0,0.1401,0.8599
+gaussian_blur_severity_1,Nearest class,0.1,0.1,0.193,0.8069999999999999
+gaussian_blur_severity_1,Nearest class,0.25,0.25,0.176,0.8240000000000001
+gaussian_blur_severity_1,Nearest class,0.5,0.5,0.166,0.834
+gaussian_blur_severity_1,Nearest class,0.75,0.75,0.15586666666666665,0.8441333333333334
+gaussian_blur_severity_1,Nearest class,0.9,0.9,0.1468888888888889,0.8531111111111112
+gaussian_blur_severity_1,Nearest class,1.0,1.0,0.1401,0.8599
+gaussian_blur_severity_1,Predicted class,0.1,0.1,0.176,0.8240000000000001
+gaussian_blur_severity_1,Predicted class,0.25,0.25,0.1688,0.8311999999999999
+gaussian_blur_severity_1,Predicted class,0.5,0.5,0.157,0.843
+gaussian_blur_severity_1,Predicted class,0.75,0.75,0.1524,0.8476
+gaussian_blur_severity_1,Predicted class,0.9,0.9,0.1461111111111111,0.8538888888888889
+gaussian_blur_severity_1,Predicted class,1.0,1.0,0.1401,0.8599
+gaussian_blur_severity_1,Equal fusion,0.1,0.1,0.0,1.0
+gaussian_blur_severity_1,Equal fusion,0.25,0.25,0.0132,0.9868
+gaussian_blur_severity_1,Equal fusion,0.5,0.5,0.059,0.9410000000000001
+gaussian_blur_severity_1,Equal fusion,0.75,0.75,0.10173333333333333,0.8982666666666667
+gaussian_blur_severity_1,Equal fusion,0.9,0.9,0.12155555555555556,0.8784444444444445
+gaussian_blur_severity_1,Equal fusion,1.0,1.0,0.1401,0.8599
+gaussian_blur_severity_2,MSP,0.1,0.1,0.135,0.865
+gaussian_blur_severity_2,MSP,0.25,0.25,0.374,0.626
+gaussian_blur_severity_2,MSP,0.5,0.5,0.5452,0.4548
+gaussian_blur_severity_2,MSP,0.75,0.75,0.6201333333333333,0.3798666666666667
+gaussian_blur_severity_2,MSP,0.9,0.9,0.6447777777777778,0.3552222222222222
+gaussian_blur_severity_2,MSP,1.0,1.0,0.6578,0.34219999999999995
+gaussian_blur_severity_2,Temperature MSP,0.1,0.1,0.137,0.863
+gaussian_blur_severity_2,Temperature MSP,0.25,0.25,0.3736,0.6264000000000001
+gaussian_blur_severity_2,Temperature MSP,0.5,0.5,0.5426,0.45740000000000003
+gaussian_blur_severity_2,Temperature MSP,0.75,0.75,0.6173333333333333,0.3826666666666667
+gaussian_blur_severity_2,Temperature MSP,0.9,0.9,0.6431111111111111,0.3568888888888889
+gaussian_blur_severity_2,Temperature MSP,1.0,1.0,0.6578,0.34219999999999995
+gaussian_blur_severity_2,Global,0.1,0.1,0.507,0.493
+gaussian_blur_severity_2,Global,0.25,0.25,0.5804,0.4196
+gaussian_blur_severity_2,Global,0.5,0.5,0.6362,0.3638
+gaussian_blur_severity_2,Global,0.75,0.75,0.6524,0.3476
+gaussian_blur_severity_2,Global,0.9,0.9,0.6592222222222223,0.34077777777777774
+gaussian_blur_severity_2,Global,1.0,1.0,0.6578,0.34219999999999995
+gaussian_blur_severity_2,Nearest class,0.1,0.1,0.489,0.511
+gaussian_blur_severity_2,Nearest class,0.25,0.25,0.57,0.43000000000000005
+gaussian_blur_severity_2,Nearest class,0.5,0.5,0.6344,0.36560000000000004
+gaussian_blur_severity_2,Nearest class,0.75,0.75,0.6524,0.3476
+gaussian_blur_severity_2,Nearest class,0.9,0.9,0.6587777777777778,0.3412222222222222
+gaussian_blur_severity_2,Nearest class,1.0,1.0,0.6578,0.34219999999999995
+gaussian_blur_severity_2,Predicted class,0.1,0.1,0.488,0.512
+gaussian_blur_severity_2,Predicted class,0.25,0.25,0.5684,0.4316
+gaussian_blur_severity_2,Predicted class,0.5,0.5,0.6316,0.36839999999999995
+gaussian_blur_severity_2,Predicted class,0.75,0.75,0.6517333333333334,0.3482666666666666
+gaussian_blur_severity_2,Predicted class,0.9,0.9,0.6584444444444445,0.3415555555555555
+gaussian_blur_severity_2,Predicted class,1.0,1.0,0.6578,0.34219999999999995
+gaussian_blur_severity_2,Equal fusion,0.1,0.1,0.264,0.736
+gaussian_blur_severity_2,Equal fusion,0.25,0.25,0.4856,0.5144
+gaussian_blur_severity_2,Equal fusion,0.5,0.5,0.6018,0.3982
+gaussian_blur_severity_2,Equal fusion,0.75,0.75,0.6270666666666667,0.37293333333333334
+gaussian_blur_severity_2,Equal fusion,0.9,0.9,0.6444444444444445,0.3555555555555555
+gaussian_blur_severity_2,Equal fusion,1.0,1.0,0.6578,0.34219999999999995
+gaussian_blur_severity_3,MSP,0.1,0.1,0.555,0.44499999999999995
+gaussian_blur_severity_3,MSP,0.25,0.25,0.6856,0.3144
+gaussian_blur_severity_3,MSP,0.5,0.5,0.7582,0.24180000000000001
+gaussian_blur_severity_3,MSP,0.75,0.75,0.7848,0.21519999999999995
+gaussian_blur_severity_3,MSP,0.9,0.9,0.7946666666666666,0.20533333333333337
+gaussian_blur_severity_3,MSP,1.0,1.0,0.8018,0.19820000000000004
+gaussian_blur_severity_3,Temperature MSP,0.1,0.1,0.551,0.44899999999999995
+gaussian_blur_severity_3,Temperature MSP,0.25,0.25,0.678,0.32199999999999995
+gaussian_blur_severity_3,Temperature MSP,0.5,0.5,0.7546,0.24539999999999995
+gaussian_blur_severity_3,Temperature MSP,0.75,0.75,0.7818666666666667,0.2181333333333333
+gaussian_blur_severity_3,Temperature MSP,0.9,0.9,0.7957777777777778,0.2042222222222222
+gaussian_blur_severity_3,Temperature MSP,1.0,1.0,0.8018,0.19820000000000004
+gaussian_blur_severity_3,Global,0.1,0.1,0.606,0.394
+gaussian_blur_severity_3,Global,0.25,0.25,0.7036,0.2964
+gaussian_blur_severity_3,Global,0.5,0.5,0.7788,0.22119999999999995
+gaussian_blur_severity_3,Global,0.75,0.75,0.8001333333333334,0.19986666666666664
+gaussian_blur_severity_3,Global,0.9,0.9,0.8057777777777778,0.19422222222222219
+gaussian_blur_severity_3,Global,1.0,1.0,0.8018,0.19820000000000004
+gaussian_blur_severity_3,Nearest class,0.1,0.1,0.598,0.402
+gaussian_blur_severity_3,Nearest class,0.25,0.25,0.6996,0.3004
+gaussian_blur_severity_3,Nearest class,0.5,0.5,0.778,0.22199999999999998
+gaussian_blur_severity_3,Nearest class,0.75,0.75,0.8006666666666666,0.19933333333333336
+gaussian_blur_severity_3,Nearest class,0.9,0.9,0.8062222222222222,0.19377777777777783
+gaussian_blur_severity_3,Nearest class,1.0,1.0,0.8018,0.19820000000000004
+gaussian_blur_severity_3,Predicted class,0.1,0.1,0.595,0.405
+gaussian_blur_severity_3,Predicted class,0.25,0.25,0.7004,0.2996
+gaussian_blur_severity_3,Predicted class,0.5,0.5,0.7788,0.22119999999999995
+gaussian_blur_severity_3,Predicted class,0.75,0.75,0.8002666666666667,0.19973333333333332
+gaussian_blur_severity_3,Predicted class,0.9,0.9,0.8054444444444444,0.1945555555555556
+gaussian_blur_severity_3,Predicted class,1.0,1.0,0.8018,0.19820000000000004
+gaussian_blur_severity_3,Equal fusion,0.1,0.1,0.536,0.46399999999999997
+gaussian_blur_severity_3,Equal fusion,0.25,0.25,0.6856,0.3144
+gaussian_blur_severity_3,Equal fusion,0.5,0.5,0.7702,0.2298
+gaussian_blur_severity_3,Equal fusion,0.75,0.75,0.7886666666666666,0.21133333333333337
+gaussian_blur_severity_3,Equal fusion,0.9,0.9,0.7947777777777778,0.2052222222222222
+gaussian_blur_severity_3,Equal fusion,1.0,1.0,0.8018,0.19820000000000004

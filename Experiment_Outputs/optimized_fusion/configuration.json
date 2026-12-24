@@ -1,0 +1,14 @@
+{
+  "selected_alpha": 1.0,
+  "thresholds": {
+    "MSP-only": 0.312958687543869,
+    "Feature-distance-only": 29.30037247770409,
+    "Equal-weight": 0.7166,
+    "Optimized": 0.312958687543869
+  },
+  "reference_size": 2500,
+  "rank_size": 1000,
+  "tuning_size": 750,
+  "calibration_size": 750,
+  "limitation": "All development subsets were previously used for checkpoint selection; test conditions previously explored. Exploratory, not independent confirmation."
+}

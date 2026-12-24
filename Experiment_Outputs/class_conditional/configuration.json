@@ -1,0 +1,27 @@
+{
+  "selected_distance": "Nearest-class",
+  "selected_alpha": 1.0,
+  "thresholds": {
+    "MSP": 0.312958687543869,
+    "Global": 29.30037247770409,
+    "Nearest-class": 29.3129199562438,
+    "Predicted-class": 29.332413781417834,
+    "Optimized fusion": 0.312958687543869
+  },
+  "reference_class_counts": [
+    235,
+    261,
+    274,
+    229,
+    222,
+    254,
+    272,
+    229,
+    270,
+    254
+  ],
+  "rank_size": 1000,
+  "tuning_size": 750,
+  "calibration_size": 750,
+  "limitation": "Checkpoint-selection validation reused; previously explored test conditions. Exploratory only."
+}

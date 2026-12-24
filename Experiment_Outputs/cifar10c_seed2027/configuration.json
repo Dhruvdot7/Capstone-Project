@@ -1,0 +1,59 @@
+{
+  "protocol": 1,
+  "source_configuration": {
+    "seed": 2027,
+    "epochs": 15,
+    "batch": 64,
+    "learning_rate": 0.001,
+    "temperature": 1.4971739207357133,
+    "best_validation_accuracy": 0.8792,
+    "thresholds": {
+      "MSP": 0.3218990337338812,
+      "Temperature MSP": 0.43824702237149893,
+      "Global": 33.77327596892014,
+      "Nearest class": 34.09793830549759,
+      "Predicted class": 34.14640853592394,
+      "Equal fusion": 0.73
+    },
+    "target_coverage": 0.9,
+    "split_sizes": {
+      "train": 40000,
+      "validation": 5000,
+      "reference": 1250,
+      "rank": 500,
+      "temperature": 750,
+      "calibration": 2500
+    },
+    "primary_comparison": "Temperature MSP vs MSP",
+    "limitation": "Single new training run, previously examined CIFAR-10 test images; not independent external confirmation."
+  },
+  "checkpoint_sha256": "04adaa7e4c4194c9487bb656e62ee0b929428d9c59ab9caec293899b743bdc40",
+  "splits_sha256": "c645a1b66b42160d923e31366177d5ce57d4d1fe23a6232199101329335ceaa1",
+  "evaluator_sha256": "ba43cbb24b33d890a5ce943e29d2fc057ebbf242403d9d3c3aa8aab2528bbd55",
+  "corruptions": [
+    "gaussian_noise",
+    "shot_noise",
+    "impulse_noise",
+    "defocus_blur",
+    "glass_blur",
+    "motion_blur",
+    "zoom_blur",
+    "snow",
+    "frost",
+    "fog",
+    "brightness",
+    "contrast",
+    "elastic_transform",
+    "pixelate",
+    "jpeg_compression"
+  ],
+  "severities": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "primary_comparison": "Temperature MSP vs MSP",
+  "limitation": "CIFAR-10-C reuses CIFAR-10 test images; one training seed."
+}

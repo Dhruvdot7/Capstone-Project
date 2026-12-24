@@ -1,0 +1,27 @@
+{
+  "seed": 123,
+  "epochs": 15,
+  "batch": 64,
+  "learning_rate": 0.001,
+  "temperature": 1.5338180970139195,
+  "best_validation_accuracy": 0.8746,
+  "thresholds": {
+    "MSP": 0.3349761211472705,
+    "Temperature MSP": 0.4505700603129413,
+    "Global": 33.94638479753486,
+    "Nearest class": 34.282091256341204,
+    "Predicted class": 34.371036139747844,
+    "Equal fusion": 0.736
+  },
+  "target_coverage": 0.9,
+  "split_sizes": {
+    "train": 40000,
+    "validation": 5000,
+    "reference": 1250,
+    "rank": 500,
+    "temperature": 750,
+    "calibration": 2500
+  },
+  "primary_comparison": "Temperature MSP vs MSP",
+  "limitation": "Single new training run, previously examined CIFAR-10 test images; not independent external confirmation."
+}

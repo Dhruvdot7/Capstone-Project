@@ -1,0 +1,15 @@
+{
+  "seeds": [
+    42,
+    123,
+    2027
+  ],
+  "mean_aurc_improvement": 0.0014103731753011273,
+  "sample_std": 0.00022356475104269382,
+  "exploratory_t_interval_95": [
+    0.0008550075462178976,
+    0.0019657388043843567
+  ],
+  "seeds_favouring_temperature": 3,
+  "limitation": "Only three training seeds; same test images and fixed partitions. Interval assumes independent approximately normal seed effects and is exploratory."
+}

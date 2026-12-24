@@ -1,0 +1,391 @@
+condition,selector,target_coverage,coverage,selective_risk,selective_accuracy
+clean,MSP,0.1,0.1,0.002,0.998
+clean,MSP,0.25,0.25,0.0008,0.9992
+clean,MSP,0.5,0.5,0.0044,0.9956
+clean,MSP,0.75,0.75,0.025733333333333334,0.9742666666666666
+clean,MSP,0.9,0.9,0.066,0.9339999999999999
+clean,MSP,1.0,1.0,0.1136,0.8864
+clean,Global,0.1,0.1,0.177,0.823
+clean,Global,0.25,0.25,0.1736,0.8264
+clean,Global,0.5,0.5,0.1502,0.8498
+clean,Global,0.75,0.75,0.1308,0.8692
+clean,Global,0.9,0.9,0.12022222222222222,0.8797777777777778
+clean,Global,1.0,1.0,0.1136,0.8864
+clean,Nearest-class,0.1,0.1,0.15,0.85
+clean,Nearest-class,0.25,0.25,0.1564,0.8436
+clean,Nearest-class,0.5,0.5,0.1418,0.8582
+clean,Nearest-class,0.75,0.75,0.12826666666666667,0.8717333333333334
+clean,Nearest-class,0.9,0.9,0.11922222222222222,0.8807777777777778
+clean,Nearest-class,1.0,1.0,0.1136,0.8864
+clean,Predicted-class,0.1,0.1,0.141,0.859
+clean,Predicted-class,0.25,0.25,0.1528,0.8472
+clean,Predicted-class,0.5,0.5,0.1382,0.8618
+clean,Predicted-class,0.75,0.75,0.1272,0.8728
+clean,Predicted-class,0.9,0.9,0.11877777777777777,0.8812222222222222
+clean,Predicted-class,1.0,1.0,0.1136,0.8864
+clean,Optimized fusion,0.1,0.1,0.002,0.998
+clean,Optimized fusion,0.25,0.25,0.0008,0.9992
+clean,Optimized fusion,0.5,0.5,0.0044,0.9956
+clean,Optimized fusion,0.75,0.75,0.025733333333333334,0.9742666666666666
+clean,Optimized fusion,0.9,0.9,0.066,0.9339999999999999
+clean,Optimized fusion,1.0,1.0,0.1136,0.8864
+gaussian_noise_severity_1,MSP,0.1,0.1,0.02,0.98
+gaussian_noise_severity_1,MSP,0.25,0.25,0.1068,0.8932
+gaussian_noise_severity_1,MSP,0.5,0.5,0.2634,0.7365999999999999
+gaussian_noise_severity_1,MSP,0.75,0.75,0.3668,0.6332
+gaussian_noise_severity_1,MSP,0.9,0.9,0.4206666666666667,0.5793333333333333
+gaussian_noise_severity_1,MSP,1.0,1.0,0.4549,0.5450999999999999
+gaussian_noise_severity_1,Global,0.1,0.1,0.449,0.5509999999999999
+gaussian_noise_severity_1,Global,0.25,0.25,0.5096,0.49039999999999995
+gaussian_noise_severity_1,Global,0.5,0.5,0.521,0.479
+gaussian_noise_severity_1,Global,0.75,0.75,0.5013333333333333,0.4986666666666667
+gaussian_noise_severity_1,Global,0.9,0.9,0.4772222222222222,0.5227777777777778
+gaussian_noise_severity_1,Global,1.0,1.0,0.4549,0.5450999999999999
+gaussian_noise_severity_1,Nearest-class,0.1,0.1,0.399,0.601
+gaussian_noise_severity_1,Nearest-class,0.25,0.25,0.4796,0.5204
+gaussian_noise_severity_1,Nearest-class,0.5,0.5,0.5036,0.49639999999999995
+gaussian_noise_severity_1,Nearest-class,0.75,0.75,0.4924,0.5076
+gaussian_noise_severity_1,Nearest-class,0.9,0.9,0.47433333333333333,0.5256666666666667
+gaussian_noise_severity_1,Nearest-class,1.0,1.0,0.4549,0.5450999999999999
+gaussian_noise_severity_1,Predicted-class,0.1,0.1,0.393,0.607
+gaussian_noise_severity_1,Predicted-class,0.25,0.25,0.4676,0.5324
+gaussian_noise_severity_1,Predicted-class,0.5,0.5,0.49,0.51
+gaussian_noise_severity_1,Predicted-class,0.75,0.75,0.48346666666666666,0.5165333333333333
+gaussian_noise_severity_1,Predicted-class,0.9,0.9,0.47,0.53
+gaussian_noise_severity_1,Predicted-class,1.0,1.0,0.4549,0.5450999999999999
+gaussian_noise_severity_1,Optimized fusion,0.1,0.1,0.02,0.98
+gaussian_noise_severity_1,Optimized fusion,0.25,0.25,0.1068,0.8932
+gaussian_noise_severity_1,Optimized fusion,0.5,0.5,0.2634,0.7365999999999999
+gaussian_noise_severity_1,Optimized fusion,0.75,0.75,0.3668,0.6332
+gaussian_noise_severity_1,Optimized fusion,0.9,0.9,0.4206666666666667,0.5793333333333333
+gaussian_noise_severity_1,Optimized fusion,1.0,1.0,0.4549,0.5450999999999999
+gaussian_noise_severity_2,MSP,0.1,0.1,0.387,0.613
+gaussian_noise_severity_2,MSP,0.25,0.25,0.6184,0.38160000000000005
+gaussian_noise_severity_2,MSP,0.5,0.5,0.7372,0.26280000000000003
+gaussian_noise_severity_2,MSP,0.75,0.75,0.7805333333333333,0.2194666666666667
+gaussian_noise_severity_2,MSP,0.9,0.9,0.7942222222222223,0.20577777777777773
+gaussian_noise_severity_2,MSP,1.0,1.0,0.8031,0.19689999999999996
+gaussian_noise_severity_2,Global,0.1,0.1,0.691,0.30900000000000005
+gaussian_noise_severity_2,Global,0.25,0.25,0.7396,0.26039999999999996
+gaussian_noise_severity_2,Global,0.5,0.5,0.7762,0.2238
+gaussian_noise_severity_2,Global,0.75,0.75,0.7952,0.20479999999999998
+gaussian_noise_severity_2,Global,0.9,0.9,0.8001111111111111,0.1998888888888889
+gaussian_noise_severity_2,Global,1.0,1.0,0.8031,0.19689999999999996
+gaussian_noise_severity_2,Nearest-class,0.1,0.1,0.661,0.33899999999999997
+gaussian_noise_severity_2,Nearest-class,0.25,0.25,0.7276,0.2724
+gaussian_noise_severity_2,Nearest-class,0.5,0.5,0.7714,0.22860000000000003
+gaussian_noise_severity_2,Nearest-class,0.75,0.75,0.7926666666666666,0.20733333333333337
+gaussian_noise_severity_2,Nearest-class,0.9,0.9,0.7987777777777778,0.2012222222222222
+gaussian_noise_severity_2,Nearest-class,1.0,1.0,0.8031,0.19689999999999996
+gaussian_noise_severity_2,Predicted-class,0.1,0.1,0.661,0.33899999999999997
+gaussian_noise_severity_2,Predicted-class,0.25,0.25,0.7264,0.27359999999999995
+gaussian_noise_severity_2,Predicted-class,0.5,0.5,0.7706,0.22940000000000005
+gaussian_noise_severity_2,Predicted-class,0.75,0.75,0.7917333333333333,0.2082666666666667
+gaussian_noise_severity_2,Predicted-class,0.9,0.9,0.7983333333333333,0.20166666666666666
+gaussian_noise_severity_2,Predicted-class,1.0,1.0,0.8031,0.19689999999999996
+gaussian_noise_severity_2,Optimized fusion,0.1,0.1,0.387,0.613
+gaussian_noise_severity_2,Optimized fusion,0.25,0.25,0.6184,0.38160000000000005
+gaussian_noise_severity_2,Optimized fusion,0.5,0.5,0.7372,0.26280000000000003
+gaussian_noise_severity_2,Optimized fusion,0.75,0.75,0.7805333333333333,0.2194666666666667
+gaussian_noise_severity_2,Optimized fusion,0.9,0.9,0.7942222222222223,0.20577777777777773
+gaussian_noise_severity_2,Optimized fusion,1.0,1.0,0.8031,0.19689999999999996
+gaussian_noise_severity_3,MSP,0.1,0.1,0.683,0.31699999999999995
+gaussian_noise_severity_3,MSP,0.25,0.25,0.7592,0.24080000000000001
+gaussian_noise_severity_3,MSP,0.5,0.5,0.8334,0.16659999999999997
+gaussian_noise_severity_3,MSP,0.75,0.75,0.8681333333333333,0.1318666666666667
+gaussian_noise_severity_3,MSP,0.9,0.9,0.8817777777777778,0.11822222222222223
+gaussian_noise_severity_3,MSP,1.0,1.0,0.8882,0.11180000000000001
+gaussian_noise_severity_3,Global,0.1,0.1,0.805,0.19499999999999995
+gaussian_noise_severity_3,Global,0.25,0.25,0.8248,0.17520000000000002
+gaussian_noise_severity_3,Global,0.5,0.5,0.856,0.14400000000000002
+gaussian_noise_severity_3,Global,0.75,0.75,0.8746666666666667,0.1253333333333333
+gaussian_noise_severity_3,Global,0.9,0.9,0.8827777777777778,0.11722222222222223
+gaussian_noise_severity_3,Global,1.0,1.0,0.8882,0.11180000000000001
+gaussian_noise_severity_3,Nearest-class,0.1,0.1,0.801,0.19899999999999995
+gaussian_noise_severity_3,Nearest-class,0.25,0.25,0.8208,0.17920000000000003
+gaussian_noise_severity_3,Nearest-class,0.5,0.5,0.8546,0.14539999999999997
+gaussian_noise_severity_3,Nearest-class,0.75,0.75,0.8738666666666667,0.12613333333333332
+gaussian_noise_severity_3,Nearest-class,0.9,0.9,0.8827777777777778,0.11722222222222223
+gaussian_noise_severity_3,Nearest-class,1.0,1.0,0.8882,0.11180000000000001
+gaussian_noise_severity_3,Predicted-class,0.1,0.1,0.8,0.19999999999999996
+gaussian_noise_severity_3,Predicted-class,0.25,0.25,0.8208,0.17920000000000003
+gaussian_noise_severity_3,Predicted-class,0.5,0.5,0.8546,0.14539999999999997
+gaussian_noise_severity_3,Predicted-class,0.75,0.75,0.8738666666666667,0.12613333333333332
+gaussian_noise_severity_3,Predicted-class,0.9,0.9,0.8826666666666667,0.11733333333333329
+gaussian_noise_severity_3,Predicted-class,1.0,1.0,0.8882,0.11180000000000001
+gaussian_noise_severity_3,Optimized fusion,0.1,0.1,0.683,0.31699999999999995
+gaussian_noise_severity_3,Optimized fusion,0.25,0.25,0.7592,0.24080000000000001
+gaussian_noise_severity_3,Optimized fusion,0.5,0.5,0.8334,0.16659999999999997
+gaussian_noise_severity_3,Optimized fusion,0.75,0.75,0.8681333333333333,0.1318666666666667
+gaussian_noise_severity_3,Optimized fusion,0.9,0.9,0.8817777777777778,0.11822222222222223
+gaussian_noise_severity_3,Optimized fusion,1.0,1.0,0.8882,0.11180000000000001
+brightness_severity_1,MSP,0.1,0.1,0.001,0.999
+brightness_severity_1,MSP,0.25,0.25,0.0008,0.9992
+brightness_severity_1,MSP,0.5,0.5,0.0048,0.9952
+brightness_severity_1,MSP,0.75,0.75,0.028933333333333332,0.9710666666666666
+brightness_severity_1,MSP,0.9,0.9,0.07188888888888889,0.9281111111111111
+brightness_severity_1,MSP,1.0,1.0,0.1203,0.8797
+brightness_severity_1,Global,0.1,0.1,0.182,0.8180000000000001
+brightness_severity_1,Global,0.25,0.25,0.1796,0.8204
+brightness_severity_1,Global,0.5,0.5,0.1596,0.8404
+brightness_severity_1,Global,0.75,0.75,0.13786666666666667,0.8621333333333333
+brightness_severity_1,Global,0.9,0.9,0.12744444444444444,0.8725555555555555
+brightness_severity_1,Global,1.0,1.0,0.1203,0.8797
+brightness_severity_1,Nearest-class,0.1,0.1,0.148,0.852
+brightness_severity_1,Nearest-class,0.25,0.25,0.1628,0.8371999999999999
+brightness_severity_1,Nearest-class,0.5,0.5,0.152,0.848
+brightness_severity_1,Nearest-class,0.75,0.75,0.136,0.864
+brightness_severity_1,Nearest-class,0.9,0.9,0.12655555555555556,0.8734444444444445
+brightness_severity_1,Nearest-class,1.0,1.0,0.1203,0.8797
+brightness_severity_1,Predicted-class,0.1,0.1,0.142,0.858
+brightness_severity_1,Predicted-class,0.25,0.25,0.1584,0.8416
+brightness_severity_1,Predicted-class,0.5,0.5,0.1464,0.8536
+brightness_severity_1,Predicted-class,0.75,0.75,0.1344,0.8656
+brightness_severity_1,Predicted-class,0.9,0.9,0.12588888888888888,0.8741111111111111
+brightness_severity_1,Predicted-class,1.0,1.0,0.1203,0.8797
+brightness_severity_1,Optimized fusion,0.1,0.1,0.001,0.999
+brightness_severity_1,Optimized fusion,0.25,0.25,0.0008,0.9992
+brightness_severity_1,Optimized fusion,0.5,0.5,0.0048,0.9952
+brightness_severity_1,Optimized fusion,0.75,0.75,0.028933333333333332,0.9710666666666666
+brightness_severity_1,Optimized fusion,0.9,0.9,0.07188888888888889,0.9281111111111111
+brightness_severity_1,Optimized fusion,1.0,1.0,0.1203,0.8797
+brightness_severity_2,MSP,0.1,0.1,0.001,0.999
+brightness_severity_2,MSP,0.25,0.25,0.0016,0.9984
+brightness_severity_2,MSP,0.5,0.5,0.0104,0.9896
+brightness_severity_2,MSP,0.75,0.75,0.04,0.96
+brightness_severity_2,MSP,0.9,0.9,0.09366666666666666,0.9063333333333333
+brightness_severity_2,MSP,1.0,1.0,0.1432,0.8568
+brightness_severity_2,Global,0.1,0.1,0.207,0.793
+brightness_severity_2,Global,0.25,0.25,0.2084,0.7916
+brightness_severity_2,Global,0.5,0.5,0.1866,0.8134
+brightness_severity_2,Global,0.75,0.75,0.1652,0.8348
+brightness_severity_2,Global,0.9,0.9,0.1521111111111111,0.8478888888888889
+brightness_severity_2,Global,1.0,1.0,0.1432,0.8568
+brightness_severity_2,Nearest-class,0.1,0.1,0.179,0.821
+brightness_severity_2,Nearest-class,0.25,0.25,0.188,0.812
+brightness_severity_2,Nearest-class,0.5,0.5,0.1772,0.8228
+brightness_severity_2,Nearest-class,0.75,0.75,0.16253333333333334,0.8374666666666667
+brightness_severity_2,Nearest-class,0.9,0.9,0.151,0.849
+brightness_severity_2,Nearest-class,1.0,1.0,0.1432,0.8568
+brightness_severity_2,Predicted-class,0.1,0.1,0.171,0.829
+brightness_severity_2,Predicted-class,0.25,0.25,0.1804,0.8196
+brightness_severity_2,Predicted-class,0.5,0.5,0.1732,0.8268
+brightness_severity_2,Predicted-class,0.75,0.75,0.16106666666666666,0.8389333333333333
+brightness_severity_2,Predicted-class,0.9,0.9,0.15044444444444444,0.8495555555555556
+brightness_severity_2,Predicted-class,1.0,1.0,0.1432,0.8568
+brightness_severity_2,Optimized fusion,0.1,0.1,0.001,0.999
+brightness_severity_2,Optimized fusion,0.25,0.25,0.0016,0.9984
+brightness_severity_2,Optimized fusion,0.5,0.5,0.0104,0.9896
+brightness_severity_2,Optimized fusion,0.75,0.75,0.04,0.96
+brightness_severity_2,Optimized fusion,0.9,0.9,0.09366666666666666,0.9063333333333333
+brightness_severity_2,Optimized fusion,1.0,1.0,0.1432,0.8568
+brightness_severity_3,MSP,0.1,0.1,0.0,1.0
+brightness_severity_3,MSP,0.25,0.25,0.0044,0.9956
+brightness_severity_3,MSP,0.5,0.5,0.0248,0.9752
+brightness_severity_3,MSP,0.75,0.75,0.0984,0.9016
+brightness_severity_3,MSP,0.9,0.9,0.15933333333333333,0.8406666666666667
+brightness_severity_3,MSP,1.0,1.0,0.2072,0.7928
+brightness_severity_3,Global,0.1,0.1,0.304,0.696
+brightness_severity_3,Global,0.25,0.25,0.2832,0.7168
+brightness_severity_3,Global,0.5,0.5,0.2578,0.7422
+brightness_severity_3,Global,0.75,0.75,0.23413333333333333,0.7658666666666667
+brightness_severity_3,Global,0.9,0.9,0.21833333333333332,0.7816666666666667
+brightness_severity_3,Global,1.0,1.0,0.2072,0.7928
+brightness_severity_3,Nearest-class,0.1,0.1,0.259,0.741
+brightness_severity_3,Nearest-class,0.25,0.25,0.2596,0.7404
+brightness_severity_3,Nearest-class,0.5,0.5,0.2476,0.7524
+brightness_severity_3,Nearest-class,0.75,0.75,0.22933333333333333,0.7706666666666666
+brightness_severity_3,Nearest-class,0.9,0.9,0.2167777777777778,0.7832222222222223
+brightness_severity_3,Nearest-class,1.0,1.0,0.2072,0.7928
+brightness_severity_3,Predicted-class,0.1,0.1,0.247,0.753
+brightness_severity_3,Predicted-class,0.25,0.25,0.2512,0.7488
+brightness_severity_3,Predicted-class,0.5,0.5,0.2436,0.7564
+brightness_severity_3,Predicted-class,0.75,0.75,0.22733333333333333,0.7726666666666666
+brightness_severity_3,Predicted-class,0.9,0.9,0.21555555555555556,0.7844444444444445
+brightness_severity_3,Predicted-class,1.0,1.0,0.2072,0.7928
+brightness_severity_3,Optimized fusion,0.1,0.1,0.0,1.0
+brightness_severity_3,Optimized fusion,0.25,0.25,0.0044,0.9956
+brightness_severity_3,Optimized fusion,0.5,0.5,0.0248,0.9752
+brightness_severity_3,Optimized fusion,0.75,0.75,0.0984,0.9016
+brightness_severity_3,Optimized fusion,0.9,0.9,0.15933333333333333,0.8406666666666667
+brightness_severity_3,Optimized fusion,1.0,1.0,0.2072,0.7928
+contrast_severity_1,MSP,0.1,0.1,0.002,0.998
+contrast_severity_1,MSP,0.25,0.25,0.0012,0.9988
+contrast_severity_1,MSP,0.5,0.5,0.005,0.995
+contrast_severity_1,MSP,0.75,0.75,0.029066666666666668,0.9709333333333333
+contrast_severity_1,MSP,0.9,0.9,0.073,0.927
+contrast_severity_1,MSP,1.0,1.0,0.1176,0.8824
+contrast_severity_1,Global,0.1,0.1,0.165,0.835
+contrast_severity_1,Global,0.25,0.25,0.1632,0.8368
+contrast_severity_1,Global,0.5,0.5,0.154,0.846
+contrast_severity_1,Global,0.75,0.75,0.13573333333333334,0.8642666666666666
+contrast_severity_1,Global,0.9,0.9,0.12488888888888888,0.8751111111111112
+contrast_severity_1,Global,1.0,1.0,0.1176,0.8824
+contrast_severity_1,Nearest-class,0.1,0.1,0.143,0.857
+contrast_severity_1,Nearest-class,0.25,0.25,0.1484,0.8516
+contrast_severity_1,Nearest-class,0.5,0.5,0.1448,0.8552
+contrast_severity_1,Nearest-class,0.75,0.75,0.1324,0.8676
+contrast_severity_1,Nearest-class,0.9,0.9,0.1238888888888889,0.8761111111111111
+contrast_severity_1,Nearest-class,1.0,1.0,0.1176,0.8824
+contrast_severity_1,Predicted-class,0.1,0.1,0.137,0.863
+contrast_severity_1,Predicted-class,0.25,0.25,0.1444,0.8556
+contrast_severity_1,Predicted-class,0.5,0.5,0.1402,0.8598
+contrast_severity_1,Predicted-class,0.75,0.75,0.13066666666666665,0.8693333333333333
+contrast_severity_1,Predicted-class,0.9,0.9,0.12311111111111112,0.8768888888888888
+contrast_severity_1,Predicted-class,1.0,1.0,0.1176,0.8824
+contrast_severity_1,Optimized fusion,0.1,0.1,0.002,0.998
+contrast_severity_1,Optimized fusion,0.25,0.25,0.0012,0.9988
+contrast_severity_1,Optimized fusion,0.5,0.5,0.005,0.995
+contrast_severity_1,Optimized fusion,0.75,0.75,0.029066666666666668,0.9709333333333333
+contrast_severity_1,Optimized fusion,0.9,0.9,0.073,0.927
+contrast_severity_1,Optimized fusion,1.0,1.0,0.1176,0.8824
+contrast_severity_2,MSP,0.1,0.1,0.002,0.998
+contrast_severity_2,MSP,0.25,0.25,0.002,0.998
+contrast_severity_2,MSP,0.5,0.5,0.0088,0.9912
+contrast_severity_2,MSP,0.75,0.75,0.044533333333333334,0.9554666666666667
+contrast_severity_2,MSP,0.9,0.9,0.09522222222222222,0.9047777777777778
+contrast_severity_2,MSP,1.0,1.0,0.1449,0.8551
+contrast_severity_2,Global,0.1,0.1,0.191,0.8089999999999999
+contrast_severity_2,Global,0.25,0.25,0.1992,0.8008
+contrast_severity_2,Global,0.5,0.5,0.1832,0.8168
+contrast_severity_2,Global,0.75,0.75,0.16786666666666666,0.8321333333333334
+contrast_severity_2,Global,0.9,0.9,0.15433333333333332,0.8456666666666667
+contrast_severity_2,Global,1.0,1.0,0.1449,0.8551
+contrast_severity_2,Nearest-class,0.1,0.1,0.158,0.842
+contrast_severity_2,Nearest-class,0.25,0.25,0.1804,0.8196
+contrast_severity_2,Nearest-class,0.5,0.5,0.1734,0.8266
+contrast_severity_2,Nearest-class,0.75,0.75,0.16346666666666668,0.8365333333333334
+contrast_severity_2,Nearest-class,0.9,0.9,0.153,0.847
+contrast_severity_2,Nearest-class,1.0,1.0,0.1449,0.8551
+contrast_severity_2,Predicted-class,0.1,0.1,0.15,0.85
+contrast_severity_2,Predicted-class,0.25,0.25,0.1728,0.8271999999999999
+contrast_severity_2,Predicted-class,0.5,0.5,0.1696,0.8304
+contrast_severity_2,Predicted-class,0.75,0.75,0.16106666666666666,0.8389333333333333
+contrast_severity_2,Predicted-class,0.9,0.9,0.15222222222222223,0.8477777777777777
+contrast_severity_2,Predicted-class,1.0,1.0,0.1449,0.8551
+contrast_severity_2,Optimized fusion,0.1,0.1,0.002,0.998
+contrast_severity_2,Optimized fusion,0.25,0.25,0.002,0.998
+contrast_severity_2,Optimized fusion,0.5,0.5,0.0088,0.9912
+contrast_severity_2,Optimized fusion,0.75,0.75,0.044533333333333334,0.9554666666666667
+contrast_severity_2,Optimized fusion,0.9,0.9,0.09522222222222222,0.9047777777777778
+contrast_severity_2,Optimized fusion,1.0,1.0,0.1449,0.8551
+contrast_severity_3,MSP,0.1,0.1,0.003,0.997
+contrast_severity_3,MSP,0.25,0.25,0.008,0.992
+contrast_severity_3,MSP,0.5,0.5,0.0368,0.9632000000000001
+contrast_severity_3,MSP,0.75,0.75,0.10893333333333333,0.8910666666666667
+contrast_severity_3,MSP,0.9,0.9,0.16977777777777778,0.8302222222222222
+contrast_severity_3,MSP,1.0,1.0,0.2177,0.7823
+contrast_severity_3,Global,0.1,0.1,0.233,0.767
+contrast_severity_3,Global,0.25,0.25,0.2624,0.7376
+contrast_severity_3,Global,0.5,0.5,0.258,0.742
+contrast_severity_3,Global,0.75,0.75,0.24506666666666665,0.7549333333333333
+contrast_severity_3,Global,0.9,0.9,0.23055555555555557,0.7694444444444444
+contrast_severity_3,Global,1.0,1.0,0.2177,0.7823
+contrast_severity_3,Nearest-class,0.1,0.1,0.194,0.806
+contrast_severity_3,Nearest-class,0.25,0.25,0.2344,0.7656000000000001
+contrast_severity_3,Nearest-class,0.5,0.5,0.2424,0.7576
+contrast_severity_3,Nearest-class,0.75,0.75,0.23853333333333335,0.7614666666666666
+contrast_severity_3,Nearest-class,0.9,0.9,0.2281111111111111,0.7718888888888888
+contrast_severity_3,Nearest-class,1.0,1.0,0.2177,0.7823
+contrast_severity_3,Predicted-class,0.1,0.1,0.18,0.8200000000000001
+contrast_severity_3,Predicted-class,0.25,0.25,0.2224,0.7776000000000001
+contrast_severity_3,Predicted-class,0.5,0.5,0.2348,0.7652
+contrast_severity_3,Predicted-class,0.75,0.75,0.2348,0.7652
+contrast_severity_3,Predicted-class,0.9,0.9,0.22577777777777777,0.7742222222222223
+contrast_severity_3,Predicted-class,1.0,1.0,0.2177,0.7823
+contrast_severity_3,Optimized fusion,0.1,0.1,0.003,0.997
+contrast_severity_3,Optimized fusion,0.25,0.25,0.008,0.992
+contrast_severity_3,Optimized fusion,0.5,0.5,0.0368,0.9632000000000001
+contrast_severity_3,Optimized fusion,0.75,0.75,0.10893333333333333,0.8910666666666667
+contrast_severity_3,Optimized fusion,0.9,0.9,0.16977777777777778,0.8302222222222222
+contrast_severity_3,Optimized fusion,1.0,1.0,0.2177,0.7823
+gaussian_blur_severity_1,MSP,0.1,0.1,0.001,0.999
+gaussian_blur_severity_1,MSP,0.25,0.25,0.0016,0.9984
+gaussian_blur_severity_1,MSP,0.5,0.5,0.0072,0.9928
+gaussian_blur_severity_1,MSP,0.75,0.75,0.04013333333333333,0.9598666666666666
+gaussian_blur_severity_1,MSP,0.9,0.9,0.08733333333333333,0.9126666666666666
+gaussian_blur_severity_1,MSP,1.0,1.0,0.1362,0.8638
+gaussian_blur_severity_1,Global,0.1,0.1,0.211,0.789
+gaussian_blur_severity_1,Global,0.25,0.25,0.192,0.808
+gaussian_blur_severity_1,Global,0.5,0.5,0.1794,0.8206
+gaussian_blur_severity_1,Global,0.75,0.75,0.15746666666666667,0.8425333333333334
+gaussian_blur_severity_1,Global,0.9,0.9,0.1448888888888889,0.8551111111111112
+gaussian_blur_severity_1,Global,1.0,1.0,0.1362,0.8638
+gaussian_blur_severity_1,Nearest-class,0.1,0.1,0.18,0.8200000000000001
+gaussian_blur_severity_1,Nearest-class,0.25,0.25,0.1724,0.8276
+gaussian_blur_severity_1,Nearest-class,0.5,0.5,0.17,0.83
+gaussian_blur_severity_1,Nearest-class,0.75,0.75,0.154,0.846
+gaussian_blur_severity_1,Nearest-class,0.9,0.9,0.14422222222222222,0.8557777777777777
+gaussian_blur_severity_1,Nearest-class,1.0,1.0,0.1362,0.8638
+gaussian_blur_severity_1,Predicted-class,0.1,0.1,0.172,0.8280000000000001
+gaussian_blur_severity_1,Predicted-class,0.25,0.25,0.1652,0.8348
+gaussian_blur_severity_1,Predicted-class,0.5,0.5,0.1662,0.8338
+gaussian_blur_severity_1,Predicted-class,0.75,0.75,0.15226666666666666,0.8477333333333333
+gaussian_blur_severity_1,Predicted-class,0.9,0.9,0.1431111111111111,0.8568888888888889
+gaussian_blur_severity_1,Predicted-class,1.0,1.0,0.1362,0.8638
+gaussian_blur_severity_1,Optimized fusion,0.1,0.1,0.001,0.999
+gaussian_blur_severity_1,Optimized fusion,0.25,0.25,0.0016,0.9984
+gaussian_blur_severity_1,Optimized fusion,0.5,0.5,0.0072,0.9928
+gaussian_blur_severity_1,Optimized fusion,0.75,0.75,0.04013333333333333,0.9598666666666666
+gaussian_blur_severity_1,Optimized fusion,0.9,0.9,0.08733333333333333,0.9126666666666666
+gaussian_blur_severity_1,Optimized fusion,1.0,1.0,0.1362,0.8638
+gaussian_blur_severity_2,MSP,0.1,0.1,0.066,0.9339999999999999
+gaussian_blur_severity_2,MSP,0.25,0.25,0.1732,0.8268
+gaussian_blur_severity_2,MSP,0.5,0.5,0.3268,0.6732
+gaussian_blur_severity_2,MSP,0.75,0.75,0.43093333333333333,0.5690666666666666
+gaussian_blur_severity_2,MSP,0.9,0.9,0.4762222222222222,0.5237777777777778
+gaussian_blur_severity_2,MSP,1.0,1.0,0.5071,0.4929
+gaussian_blur_severity_2,Global,0.1,0.1,0.413,0.587
+gaussian_blur_severity_2,Global,0.25,0.25,0.4684,0.5316000000000001
+gaussian_blur_severity_2,Global,0.5,0.5,0.4934,0.5065999999999999
+gaussian_blur_severity_2,Global,0.75,0.75,0.5025333333333334,0.4974666666666666
+gaussian_blur_severity_2,Global,0.9,0.9,0.5073333333333333,0.4926666666666667
+gaussian_blur_severity_2,Global,1.0,1.0,0.5071,0.4929
+gaussian_blur_severity_2,Nearest-class,0.1,0.1,0.386,0.614
+gaussian_blur_severity_2,Nearest-class,0.25,0.25,0.4532,0.5468
+gaussian_blur_severity_2,Nearest-class,0.5,0.5,0.4848,0.5152
+gaussian_blur_severity_2,Nearest-class,0.75,0.75,0.4996,0.5004
+gaussian_blur_severity_2,Nearest-class,0.9,0.9,0.5061111111111111,0.49388888888888893
+gaussian_blur_severity_2,Nearest-class,1.0,1.0,0.5071,0.4929
+gaussian_blur_severity_2,Predicted-class,0.1,0.1,0.377,0.623
+gaussian_blur_severity_2,Predicted-class,0.25,0.25,0.4496,0.5504
+gaussian_blur_severity_2,Predicted-class,0.5,0.5,0.4842,0.5158
+gaussian_blur_severity_2,Predicted-class,0.75,0.75,0.49906666666666666,0.5009333333333333
+gaussian_blur_severity_2,Predicted-class,0.9,0.9,0.5055555555555555,0.49444444444444446
+gaussian_blur_severity_2,Predicted-class,1.0,1.0,0.5071,0.4929
+gaussian_blur_severity_2,Optimized fusion,0.1,0.1,0.066,0.9339999999999999
+gaussian_blur_severity_2,Optimized fusion,0.25,0.25,0.1732,0.8268
+gaussian_blur_severity_2,Optimized fusion,0.5,0.5,0.3268,0.6732
+gaussian_blur_severity_2,Optimized fusion,0.75,0.75,0.43093333333333333,0.5690666666666666
+gaussian_blur_severity_2,Optimized fusion,0.9,0.9,0.4762222222222222,0.5237777777777778
+gaussian_blur_severity_2,Optimized fusion,1.0,1.0,0.5071,0.4929
+gaussian_blur_severity_3,MSP,0.1,0.1,0.369,0.631
+gaussian_blur_severity_3,MSP,0.25,0.25,0.4968,0.5032
+gaussian_blur_severity_3,MSP,0.5,0.5,0.5956,0.4044
+gaussian_blur_severity_3,MSP,0.75,0.75,0.6574666666666666,0.34253333333333336
+gaussian_blur_severity_3,MSP,0.9,0.9,0.6838888888888889,0.3161111111111111
+gaussian_blur_severity_3,MSP,1.0,1.0,0.7035,0.2965
+gaussian_blur_severity_3,Global,0.1,0.1,0.575,0.42500000000000004
+gaussian_blur_severity_3,Global,0.25,0.25,0.6444,0.3556
+gaussian_blur_severity_3,Global,0.5,0.5,0.6908,0.30920000000000003
+gaussian_blur_severity_3,Global,0.75,0.75,0.7045333333333333,0.29546666666666666
+gaussian_blur_severity_3,Global,0.9,0.9,0.7055555555555556,0.2944444444444444
+gaussian_blur_severity_3,Global,1.0,1.0,0.7035,0.2965
+gaussian_blur_severity_3,Nearest-class,0.1,0.1,0.558,0.44199999999999995
+gaussian_blur_severity_3,Nearest-class,0.25,0.25,0.634,0.366
+gaussian_blur_severity_3,Nearest-class,0.5,0.5,0.6872,0.31279999999999997
+gaussian_blur_severity_3,Nearest-class,0.75,0.75,0.7028,0.2972
+gaussian_blur_severity_3,Nearest-class,0.9,0.9,0.7046666666666667,0.29533333333333334
+gaussian_blur_severity_3,Nearest-class,1.0,1.0,0.7035,0.2965
+gaussian_blur_severity_3,Predicted-class,0.1,0.1,0.559,0.44099999999999995
+gaussian_blur_severity_3,Predicted-class,0.25,0.25,0.63,0.37
+gaussian_blur_severity_3,Predicted-class,0.5,0.5,0.688,0.31200000000000006
+gaussian_blur_severity_3,Predicted-class,0.75,0.75,0.7021333333333334,0.2978666666666666
+gaussian_blur_severity_3,Predicted-class,0.9,0.9,0.7038888888888889,0.2961111111111111
+gaussian_blur_severity_3,Predicted-class,1.0,1.0,0.7035,0.2965
+gaussian_blur_severity_3,Optimized fusion,0.1,0.1,0.369,0.631
+gaussian_blur_severity_3,Optimized fusion,0.25,0.25,0.4968,0.5032
+gaussian_blur_severity_3,Optimized fusion,0.5,0.5,0.5956,0.4044
+gaussian_blur_severity_3,Optimized fusion,0.75,0.75,0.6574666666666666,0.34253333333333336
+gaussian_blur_severity_3,Optimized fusion,0.9,0.9,0.6838888888888889,0.3161111111111111
+gaussian_blur_severity_3,Optimized fusion,1.0,1.0,0.7035,0.2965

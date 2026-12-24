@@ -1,0 +1,14 @@
+{
+  "temperature": 1.2943965816714738,
+  "temperature_fit_size": 750,
+  "threshold_calibration_size": 750,
+  "thresholds": {
+    "Original": 0.312958713276749,
+    "Temperature-scaled": 0.38116825341372
+  },
+  "bins": 15,
+  "target_coverage": 0.9,
+  "development_nll_before": 0.2933954245216528,
+  "development_nll_after": 0.2814336016785979,
+  "limitation": "Checkpoint-selection validation reused; previously explored test conditions. Exploratory only."
+}
